@@ -64,12 +64,23 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases_(Pinecone%2FChroma)-6E56CF?style=flat)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ---
 
 ### 💼 Experience
 
-**Full Stack Engineer Intern — TechGenesys** | *Jul 2026 – Aug 2026 | Internship*
+**Full Stack AI Engineer Intern — TechGenesys** | *Jul 2026 – Aug 2026 | Internship*
+- Built and integrated AI-powered features into full-stack web applications, connecting LLM APIs to React/Node.js interfaces for real-time, AI-driven user experiences
+- Designed and engineered prompts for generative AI workflows, improving output accuracy and consistency across model responses
+- Implemented retrieval-augmented generation (RAG) components, integrating vector-based search to ground AI responses in domain-specific data
+- Collaborated on end-to-end AI feature development, from backend model integration to frontend UI, within a full-stack engineering workflow
 
 **MERN Stack Developer Intern — Digitalis Global** | *Jun 2025 – Sep 2025 | On-site*
 - Architected and deployed full-stack features using React.js, Node.js, and MongoDB, ensuring seamless data synchronization and high performance
