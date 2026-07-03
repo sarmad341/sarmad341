@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Sarmad</h1>
-<h3 align="center">Full-Stack Developer | MERN Stack | AI/ML Enthusiast</h3>
+<h3 align="center">Full-Stack Developer | MERN Stack | AI/ML</h3>
 
 <p align="center">
   <a href="mailto:muhammadsarmad2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
@@ -12,9 +12,9 @@
 ### 🧑‍💻 About Me
 
 - 🎓 Bachelor of Computer Science student at **Pak-Austria Fachhochschule Institute of Applied Sciences & Technology** (2023 – 2027)
-- 💻 Entry-level Full-Stack Developer with hands-on experience building responsive, production-ready web apps using the **MERN stack**
-- 🤖 Exploring **Generative AI, multimodal AI systems, LLM integration, and NLP fundamentals**
-- 🌱 Currently deepening my skills in **AI-driven web development** and **data pipeline automation**
+- 💻 Full-Stack Developer with hands-on experience building responsive, production-ready web apps using the **MERN stack**
+- 🤖 **Generative AI, multimodal AI systems, LLM integration, and NLP fundamentals**
+- 🌱 **AI-driven web development** and **data pipeline automation**
 - 📫 Reach me at **muhammadsarmad2003@gmail.com** | **+92 330 3433022**
 
 ---
