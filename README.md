@@ -3,8 +3,8 @@
 
 <p align="center">
   <a href="mailto:muhammadsarmad2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/muhammadsarmad024"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/sarmad341"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
 </p>
 
 ---
@@ -13,7 +13,7 @@
 
 - 🎓 Bachelor of Computer Science student at **Pak-Austria Fachhochschule Institute of Applied Sciences & Technology** (2023 – 2027)
 - 💻 Entry-level Full-Stack Developer with hands-on experience building responsive, production-ready web apps using the **MERN stack**
-- 🤖 Exploring **Generative AI, LLM integration, and NLP fundamentals**
+- 🤖 Exploring **Generative AI, multimodal AI systems, LLM integration, and NLP fundamentals**
 - 🌱 Currently deepening my skills in **AI-driven web development** and **data pipeline automation**
 - 📫 Reach me at **muhammadsarmad2003@gmail.com** | **+92 330 3433022**
 
@@ -22,30 +22,45 @@
 ### 🛠️ Tech Stack
 
 **Frontend**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 **Backend & Databases**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 
 **AI / ML & Data**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-4B8BBE?style=flat)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat)
+![NLP](https://img.shields.io/badge/Natural_Language_Processing-00A67E?style=flat)
+![Generative AI for Web Developers](https://img.shields.io/badge/Generative_AI_for_Web_Developers-8E75B2?style=flat)
 
 **Tools & Platforms**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
@@ -53,6 +68,8 @@
 ---
 
 ### 💼 Experience
+
+**Full Stack Engineer Intern — TechGenesys** | *Jul 2026 – Aug 2026 | Internship*
 
 **MERN Stack Developer Intern — Digitalis Global** | *Jun 2025 – Sep 2025 | On-site*
 - Architected and deployed full-stack features using React.js, Node.js, and MongoDB, ensuring seamless data synchronization and high performance
@@ -72,11 +89,28 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| **AI Resume Analyzer** | AI-powered resume analysis platform matching resumes to job requirements, with auth, upload, storage & AI-based evaluation | React.js, React Router, Puter.js, AI |
-| **AI Notion App** | Real-time collaborative editor with live cursors, rich-text sync, and scalable state-driven UI for multi-user workflows | Next.js, React.js, Real-Time Collaboration |
-| **Disney+ Clone (AI Recommendations)** | Disney+ inspired app with AI-based personalized movie recommendations via TMDb API | Next.js, Microsoft Azure, TMDb API |
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">Description</th>
+    <th align="left">Tech</th>
+  </tr>
+  <tr>
+    <td valign="top"><b>AI Resume Analyzer</b></td>
+    <td valign="top">AI-powered resume analysis platform matching resumes to job requirements, with authentication, resume upload, storage, and an AI-based evaluation workflow</td>
+    <td valign="top">React.js, React Router, Puter.js, AI</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>ClearLens — AI-Powered Content Moderation Platform</b></td>
+    <td valign="top">Full-stack content moderation system that screens user-submitted images against configurable AI-driven policy categories, supports a structured appeal workflow, and gives admins full control over enforcement rules and analytics. Uses Google Gemini vision for AI screening, with the screening logic isolated in a single service for easy provider swaps.</td>
+    <td valign="top">React (Vite), Node.js, Express, MongoDB, Clerk Auth, Google Gemini, Docker</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Multimodal Lie-of-Omission Detector for Compliance Documents</b></td>
+    <td valign="top">Full-stack compliance-document review system that reasons jointly over structured claim text and supporting images to detect a specific failure mode: evidence that is technically authentic but fails to substantiate what a claim states. Distinguishes contradiction from absence of evidence as separate, first-class outcomes, using zero-shot prompting with local + free-tier multimodal models to keep infrastructure cost at zero.</td>
+    <td valign="top">React 18, Vite, TypeScript, TailwindCSS, FastAPI, Python, MongoDB, Ollama (Qwen3-VL / MiniCPM-V), Gemini 2.5 Flash, OpenCV, Docker</td>
+  </tr>
+</table>
 
 ---
 
@@ -89,5 +123,5 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=sarmad341&show_icons=true&theme=default" alt="GitHub Stats"/>
 </p>
